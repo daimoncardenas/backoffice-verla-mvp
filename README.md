@@ -16,3 +16,7 @@ Next.js App Router, TypeScript, MongoDB con Mongoose y autenticación JWT.
 
 Configura MongoDB, JWT y las credenciales de servicios externos en `.env.local`.
 No se versionan archivos `.env*`.
+
+## Despliegue
+
+- Redispliegue Netlify: 2026-11-26.
